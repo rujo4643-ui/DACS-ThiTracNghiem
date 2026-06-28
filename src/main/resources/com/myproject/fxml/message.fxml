@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane style="-fx-background-color: linear-gradient(to bottom right, #9fccff, #375bff); -fx-background-radius: 10px;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <padding>
+      <Insets bottom="10.0" left="10.0" right="19.0" top="10.0" />
+   </padding>
+   <left>
+      <VBox BorderPane.alignment="CENTER">
+         <children>
+            <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="date" text="09/04/2007" wrappingWidth="151.5015869140625">
+               <font>
+                  <Font name="System Bold" size="19.0" />
+               </font>
+            </Text>
+            <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="time" text="00:00" wrappingWidth="151.50158690140626">
+               <font>
+                  <Font name="System Bold" size="19.0" />
+               </font>
+            </Text>
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <BorderPane BorderPane.alignment="CENTER">
+         <top>
+            <Label styleClass="title" text="Chính thức ra mắt ứng dụng THITRACNGHIEM!" textFill="WHITE" BorderPane.alignment="BOTTOM_LEFT">
+               <font>
+                  <Font name="System Bold" size="19.0" />
+               </font>
+            </Label>
+         </top>
+         <center>
+            <Label styleClass="detail" text="Đội ngũ phát triển xin vui mừng thông báo: Ứng dụng desktop THITRACNGHIEM đã chính thức phát hành phiên bản đầu tiên" textFill="WHITE" wrapText="true" BorderPane.alignment="TOP_LEFT">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+         </center>
+      </BorderPane>
+   </center>
+   <effect>
+      <DropShadow>
+         <color>
+            <Color red="0.529411792755127" green="0.7019608020782471" blue="1.0" />
+         </color>
+      </DropShadow>
+   </effect>
+</BorderPane>

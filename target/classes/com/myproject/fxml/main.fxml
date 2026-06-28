@@ -1,0 +1,1256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.ColorAdjust?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.shape.Arc?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.text.TextFlow?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="675.0" prefWidth="983.0" style="-fx-background-color: #080f60#c9f4ff;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <left>
+      <BorderPane prefHeight="675.0" prefWidth="191.0" style="-fx-background-color: linear-gradient(to bottom right, #9fccff, #375bff);" BorderPane.alignment="CENTER">
+         <top>
+            <StackPane prefHeight="128.0" prefWidth="262.0" BorderPane.alignment="CENTER">
+               <children>
+                  <ImageView fitHeight="100.0" fitWidth="150.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../image/logo.png" />
+                     </image>
+                     <effect>
+                        <ColorAdjust brightness="1.0" contrast="1.0" />
+                     </effect>
+                     <StackPane.margin>
+                        <Insets bottom="20.0" top="20.0" />
+                     </StackPane.margin>
+                  </ImageView>
+               </children>
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+            </StackPane>
+         </top>
+         <bottom>
+            <VBox prefHeight="63.0" prefWidth="262.0" spacing="10.0" BorderPane.alignment="CENTER">
+               <children>
+                  <StackPane prefHeight="52.0" prefWidth="262.0" styleClass="nav">
+                     <children>
+                        <Rectangle id="shadow" arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="52.0" opacity="0.2" strokeType="INSIDE" width="222.0">
+                           <StackPane.margin>
+                              <Insets left="40.0" />
+                           </StackPane.margin>
+                        </Rectangle>
+                        <Arc id="shadow" fill="WHITE" length="180.0" opacity="0.2" radiusX="26.0" radiusY="26.0" startAngle="90.0" strokeType="INSIDE" type="ROUND">
+                           <StackPane.margin>
+                              <Insets right="208.0" />
+                           </StackPane.margin>
+                        </Arc>
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Đăng xuất">
+                           <font>
+                              <Font name="Arial Bold" size="21.0" />
+                           </font>
+                           <StackPane.margin>
+                              <Insets right="20.0" />
+                           </StackPane.margin>
+                        </Text>
+                        <Circle fill="#00249140" radius="19.0" strokeType="INSIDE">
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </Circle>
+                        <ImageView fitHeight="25.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../image/logout.png" />
+                           </image>
+                           <effect>
+                              <ColorAdjust brightness="1.0" />
+                           </effect>
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </ImageView>
+                        <Circle id="icon" fill="WHITE" radius="19.0" strokeType="INSIDE">
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </Circle>
+                        <ImageView id="icon" fitHeight="25.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true" styleClass="image">
+                           <image>
+                              <Image url="@../image/logout.png" />
+                           </image>
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </ImageView>
+                     </children>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </StackPane>
+               </children>
+            </VBox>
+         </bottom>
+         <effect>
+            <DropShadow>
+               <color>
+                  <Color red="0.529411792755127" green="0.7019608020782471" blue="1.0" />
+               </color>
+            </DropShadow>
+         </effect>
+         <center>
+            <VBox alignment="TOP_RIGHT" prefHeight="153.0" prefWidth="262.0" spacing="10.0" BorderPane.alignment="CENTER">
+               <children>
+                  <StackPane id="select" prefHeight="22.0" prefWidth="262.0" styleClass="nav">
+                     <children>
+                        <Rectangle id="shadow" arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="52.0" opacity="0.2" strokeType="INSIDE" width="222.0">
+                           <StackPane.margin>
+                              <Insets left="40.0" />
+                           </StackPane.margin>
+                        </Rectangle>
+                        <Arc id="shadow" fill="WHITE" length="180.0" opacity="0.2" radiusX="26.0" radiusY="26.0" startAngle="90.0" strokeType="INSIDE" type="ROUND">
+                           <StackPane.margin>
+                              <Insets right="208.0" />
+                           </StackPane.margin>
+                        </Arc>
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Trang chủ">
+                           <font>
+                              <Font name="Arial Bold" size="21.0" />
+                           </font>
+                           <StackPane.margin>
+                              <Insets right="20.0" />
+                           </StackPane.margin>
+                        </Text>
+                        <Circle fill="#00249140" radius="19.0" strokeType="INSIDE">
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </Circle>
+                        <ImageView fitHeight="25.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../image/home.png" />
+                           </image>
+                           <effect>
+                              <ColorAdjust brightness="1.0" />
+                           </effect>
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </ImageView>
+                        <Circle id="icon" fill="WHITE" radius="19.0" strokeType="INSIDE">
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </Circle>
+                        <ImageView id="icon" fitHeight="25.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true" styleClass="image">
+                           <image>
+                              <Image url="@../image/home.png" />
+                           </image>
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                           <effect>
+                              <ColorAdjust />
+                           </effect>
+                        </ImageView>
+                     </children>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </StackPane>
+                  <StackPane prefHeight="52.0" prefWidth="262.0" styleClass="nav">
+                     <children>
+                        <Rectangle id="shadow" arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="52.0" opacity="0.2" strokeType="INSIDE" width="222.0">
+                           <StackPane.margin>
+                              <Insets left="40.0" />
+                           </StackPane.margin>
+                        </Rectangle>
+                        <Arc id="shadow" fill="WHITE" length="180.0" opacity="0.2" radiusX="26.0" radiusY="26.0" startAngle="90.0" strokeType="INSIDE" type="ROUND">
+                           <StackPane.margin>
+                              <Insets right="208.0" />
+                           </StackPane.margin>
+                        </Arc>
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Bài trắc nghiệm">
+                           <font>
+                              <Font name="Arial Bold" size="21.0" />
+                           </font>
+                           <StackPane.margin>
+                              <Insets left="40.0" />
+                           </StackPane.margin>
+                        </Text>
+                        <Circle fill="#00249140" radius="19.0" strokeType="INSIDE">
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </Circle>
+                        <ImageView fitHeight="25.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../image/test.png" />
+                           </image>
+                           <effect>
+                              <ColorAdjust brightness="1.0" />
+                           </effect>
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </ImageView>
+                        <Circle id="icon" fill="WHITE" radius="19.0" strokeType="INSIDE">
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </Circle>
+                        <ImageView id="icon" fitHeight="22.0" fitWidth="20.0" pickOnBounds="true" preserveRatio="true" styleClass="image">
+                           <image>
+                              <Image url="@../image/test.png" />
+                           </image>
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </ImageView>
+                     </children>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </StackPane>
+                  <StackPane prefHeight="52.0" prefWidth="262.0" styleClass="nav">
+                     <children>
+                        <Rectangle id="shadow" arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="52.0" opacity="0.2" strokeType="INSIDE" width="222.0">
+                           <StackPane.margin>
+                              <Insets left="40.0" />
+                           </StackPane.margin>
+                        </Rectangle>
+                        <Arc id="shadow" fill="WHITE" length="180.0" opacity="0.2" radiusX="26.0" radiusY="26.0" startAngle="90.0" strokeType="INSIDE" type="ROUND">
+                           <StackPane.margin>
+                              <Insets right="208.0" />
+                           </StackPane.margin>
+                        </Arc>
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Lịch sử">
+                           <font>
+                              <Font name="Arial Bold" size="21.0" />
+                           </font>
+                           <StackPane.margin>
+                              <Insets right="40.0" />
+                           </StackPane.margin>
+                        </Text>
+                        <Circle fill="#00249140" radius="19.0" strokeType="INSIDE">
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </Circle>
+                        <ImageView fitHeight="25.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../image/history.png" />
+                           </image>
+                           <effect>
+                              <ColorAdjust brightness="1.0" />
+                           </effect>
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </ImageView>
+                        <Circle id="icon" fill="WHITE" radius="19.0" strokeType="INSIDE">
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </Circle>
+                        <ImageView id="icon" fitHeight="25.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true" styleClass="image">
+                           <image>
+                              <Image url="@../image/history.png" />
+                           </image>
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </ImageView>
+                     </children>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </StackPane>
+                  <StackPane id="database" prefHeight="52.0" prefWidth="262.0" styleClass="nav" visible="false">
+                     <children>
+                        <Rectangle id="shadow" arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="52.0" opacity="0.2" strokeType="INSIDE" width="222.0">
+                           <StackPane.margin>
+                              <Insets left="40.0" />
+                           </StackPane.margin>
+                        </Rectangle>
+                        <Arc id="shadow" fill="WHITE" length="180.0" opacity="0.2" radiusX="26.0" radiusY="26.0" startAngle="90.0" strokeType="INSIDE" type="ROUND">
+                           <StackPane.margin>
+                              <Insets right="208.0" />
+                           </StackPane.margin>
+                        </Arc>
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Quản lý">
+                           <font>
+                              <Font name="Arial Bold" size="21.0" />
+                           </font>
+                           <StackPane.margin>
+                              <Insets right="40.0" />
+                           </StackPane.margin>
+                        </Text>
+                        <Circle fill="#00249140" radius="19.0" strokeType="INSIDE">
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </Circle>
+                        <ImageView fitHeight="25.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../image/database.png" />
+                           </image>
+                           <effect>
+                              <ColorAdjust brightness="1.0" />
+                           </effect>
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </ImageView>
+                        <Circle id="icon" fill="WHITE" radius="19.0" strokeType="INSIDE">
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </Circle>
+                        <ImageView id="icon" fitHeight="25.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true" styleClass="image">
+                           <image>
+                              <Image url="@../image/database.png" />
+                           </image>
+                           <StackPane.margin>
+                              <Insets right="180.0" />
+                           </StackPane.margin>
+                        </ImageView>
+                     </children>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </StackPane>
+               </children>
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <padding>
+                  <Insets top="20.0" />
+               </padding>
+            </VBox>
+         </center>
+      </BorderPane>
+   </left>
+   <center>
+      <StackPane prefHeight="150.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <VBox id="createQuest" opacity="0.0" prefHeight="200.0" prefWidth="100.0" spacing="5.0" styleClass="section" visible="false">
+               <children>
+                  <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Câu hỏi" wrappingWidth="285.22731018066406">
+                     <font>
+                        <Font name="System Bold" size="24.0" />
+                     </font>
+                  </Text>
+                  <TextField id="url" prefHeight="36.0" prefWidth="658.0" styleClass="textfield" />
+                  <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Đáp án đúng" wrappingWidth="285.22731018066406">
+                     <font>
+                        <Font name="System Bold" size="24.0" />
+                     </font>
+                  </Text>
+                  <TextField id="url" prefHeight="36.0" prefWidth="320.0" styleClass="textfield" />
+                  <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Đáp án sai" wrappingWidth="285.22731018066406">
+                     <font>
+                        <Font name="System Bold" size="24.0" />
+                     </font>
+                  </Text>
+                  <TextField id="url" prefHeight="36.0" prefWidth="320.0" styleClass="textfield" />
+                  <TextField id="url" prefHeight="36.0" prefWidth="320.0" styleClass="textfield" />
+                  <TextField id="url" prefHeight="36.0" prefWidth="320.0" styleClass="textfield" />
+                  <HBox alignment="BOTTOM_RIGHT" prefHeight="45.0" prefWidth="290.0" spacing="5.0" VBox.vgrow="ALWAYS">
+                     <children>
+                        <Button id="complete" mnemonicParsing="false" prefWidth="165.0" text="Hoàn tất" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="20.0" />
+                           </font>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                        <Button id="cancel" mnemonicParsing="false" prefWidth="165.0" text="Hủy" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="20.0" />
+                           </font>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox id="test" opacity="0.0" prefHeight="200.0" prefWidth="641.0" spacing="10.0" styleClass="section" visible="false">
+               <children>
+                  <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Tạo mới">
+                     <font>
+                        <Font name="System Bold" size="30.0" />
+                     </font>
+                  </Text>
+                  <VBox id="createTest" alignment="CENTER" prefHeight="110.0" prefWidth="641.0" style="-fx-background-radius: 5px;" styleClass="button" VBox.vgrow="ALWAYS">
+                     <children>
+                        <ImageView fitHeight="51.0" fitWidth="54.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../image/plus.png" />
+                           </image>
+                           <effect>
+                              <ColorAdjust brightness="1.0" />
+                           </effect>
+                        </ImageView>
+                     </children>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </VBox>
+                  <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Danh mục">
+                     <font>
+                        <Font name="System Bold" size="30.0" />
+                     </font>
+                  </Text>
+                  <HBox alignment="CENTER" spacing="5.0" VBox.vgrow="ALWAYS">
+                     <children>
+                        <VBox id="genre" alignment="CENTER" prefHeight="90.0" prefWidth="641.0" style="-fx-background-radius: 5px;" styleClass="button">
+                           <children>
+                              <ImageView fitHeight="76.0" fitWidth="36.0" pickOnBounds="true" preserveRatio="true" styleClass="icon">
+                                 <image>
+                                    <Image url="@../image/home.png" />
+                                 </image>
+                                 <effect>
+                                    <ColorAdjust brightness="1.0" />
+                                 </effect>
+                              </ImageView>
+                           </children>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </VBox>
+                        <VBox id="genre" alignment="CENTER" prefHeight="90.0" prefWidth="641.0" style="-fx-background-radius: 5px;" styleClass="button">
+                           <children>
+                              <ImageView fitHeight="43.0" fitWidth="46.0" pickOnBounds="true" preserveRatio="true" styleClass="icon">
+                                 <image>
+                                    <Image url="@../image/math.png" />
+                                 </image>
+                                 <effect>
+                                    <ColorAdjust brightness="1.0" />
+                                 </effect>
+                              </ImageView>
+                           </children>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </VBox>
+                        <VBox id="genre" alignment="CENTER" prefHeight="90.0" prefWidth="641.0" style="-fx-background-radius: 5px;" styleClass="button">
+                           <children>
+                              <ImageView fitHeight="46.0" fitWidth="47.0" pickOnBounds="true" preserveRatio="true" styleClass="icon">
+                                 <image>
+                                    <Image url="@../image/language.png" />
+                                 </image>
+                                 <effect>
+                                    <ColorAdjust brightness="1.0" />
+                                 </effect>
+                              </ImageView>
+                           </children>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </VBox>
+                        <VBox id="genre" alignment="CENTER" prefHeight="90.0" prefWidth="641.0" style="-fx-background-radius: 5px;" styleClass="button">
+                           <children>
+                              <ImageView fitHeight="51.0" fitWidth="54.0" pickOnBounds="true" preserveRatio="true" styleClass="icon">
+                                 <image>
+                                    <Image url="@../image/historical.png" />
+                                 </image>
+                                 <effect>
+                                    <ColorAdjust brightness="1.0" />
+                                 </effect>
+                              </ImageView>
+                           </children>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </VBox>
+                        <VBox id="genre" alignment="CENTER" prefHeight="90.0" prefWidth="641.0" style="-fx-background-radius: 5px;" styleClass="button">
+                           <children>
+                              <ImageView fitHeight="50.0" fitWidth="57.0" pickOnBounds="true" preserveRatio="true" styleClass="icon">
+                                 <image>
+                                    <Image url="@../image/art.png" />
+                                 </image>
+                                 <effect>
+                                    <ColorAdjust brightness="1.0" />
+                                 </effect>
+                              </ImageView>
+                           </children>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </VBox>
+                        <VBox id="genre" alignment="CENTER" prefHeight="90.0" prefWidth="641.0" style="-fx-background-radius: 5px;" styleClass="button">
+                           <children>
+                              <ImageView fitHeight="48.0" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" styleClass="icon">
+                                 <image>
+                                    <Image url="@../image/it.png" />
+                                 </image>
+                                 <effect>
+                                    <ColorAdjust brightness="1.0" />
+                                 </effect>
+                              </ImageView>
+                           </children>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </VBox>
+                     </children>
+                  </HBox>
+                  <BorderPane>
+                     <center>
+                        <StackPane prefHeight="25.0" prefWidth="566.0" BorderPane.alignment="CENTER">
+                           <children>
+                              <TextField id="inputSearch" focusTraversable="false" prefHeight="78.0" prefWidth="472.0" promptText="ID HOẶC TIÊU ĐỀ">
+                                 <font>
+                                    <Font size="29.0" />
+                                 </font>
+                                 <StackPane.margin>
+                                    <Insets right="10.0" />
+                                 </StackPane.margin>
+                              </TextField>
+                           </children>
+                        </StackPane>
+                     </center>
+                     <right>
+                        <Button id="search" mnemonicParsing="false" prefHeight="72.0" prefWidth="178.0" text="TÌM KIẾM" textAlignment="CENTER" textFill="WHITE" BorderPane.alignment="CENTER">
+                           <font>
+                              <Font name="System Bold" size="27.0" />
+                           </font>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                     </right>
+                  </BorderPane>
+                  <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Đề xuất">
+                     <font>
+                        <Font name="System Bold" size="30.0" />
+                     </font>
+                  </Text>
+                  <ScrollPane id="recommend" fitToHeight="true" hbarPolicy="NEVER" pannable="true" style="-fx-background-color: none; -fx-background: none;" vbarPolicy="NEVER">
+                     <content>
+                        <HBox alignment="CENTER_LEFT" prefHeight="226.0" prefWidth="639.0" spacing="5.0" />
+                     </content>
+                  </ScrollPane>
+               </children>
+            </VBox>
+            <FlowPane id="detail" alignment="CENTER" columnHalignment="CENTER" hgap="20.0" opacity="0.0" prefHeight="200.0" prefWidth="200.0" styleClass="section" vgap="20.0" visible="false">
+               <children>
+                  <ImageView id="image" fitHeight="318.0" fitWidth="466.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../image/background.jpg" />
+                     </image>
+                     <effect>
+                        <DropShadow>
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </DropShadow>
+                     </effect>
+                  </ImageView>
+                  <VBox alignment="CENTER" spacing="10.0">
+                     <children>
+                        <TextFlow prefHeight="50.0" prefWidth="626.0">
+                           <children>
+                              <Text id="title" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Test" wrappingWidth="143.66191864013672">
+                                 <font>
+                                    <Font name="System Bold" size="35.0" />
+                                 </font>
+                              </Text>
+                              <Text id="id" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="  #0001  " wrappingWidth="348.4618682861328">
+                                 <font>
+                                    <Font name="System Bold" size="35.0" />
+                                 </font>
+                              </Text>
+                           </children>
+                        </TextFlow>
+                        <HBox alignment="CENTER_LEFT" prefHeight="29.0" prefWidth="626.0" spacing="10.0">
+                           <children>
+                              <Pane id="avatar" maxHeight="185.0" maxWidth="186.0" minHeight="-Infinity" minWidth="-Infinity" prefHeight="31.0" prefWidth="32.0">
+                                 <effect>
+                                    <DropShadow>
+                                       <color>
+                                          <Color red="1.0" green="1.0" blue="1.0" />
+                                       </color>
+                                    </DropShadow>
+                                 </effect>
+                              </Pane>
+                              <Text id="creator" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Trung" wrappingWidth="297.74185943603516">
+                                 <font>
+                                    <Font name="System Bold" size="23.0" />
+                                 </font>
+                              </Text>
+                           </children>
+                        </HBox>
+                        <TextFlow>
+                           <children>
+                              <Label id="description" alignment="TOP_LEFT" prefWidth="626.0" text="Hello world!" textFill="WHITE" wrapText="true">
+                                 <font>
+                                    <Font size="20.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </TextFlow>
+                        <TextFlow layoutX="10.0" layoutY="112.0">
+                           <children>
+                              <Text id="total" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="8" wrappingWidth="535.3417739868164">
+                                 <font>
+                                    <Font name="System Bold" size="25.0" />
+                                 </font>
+                              </Text>
+                              <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text=" CÂU - " wrappingWidth="535.3417739868164">
+                                 <font>
+                                    <Font name="System Bold" size="25.0" />
+                                 </font>
+                              </Text>
+                              <Text id="date" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="00:00:00 2000/1/1" wrappingWidth="535.3417739868164">
+                                 <font>
+                                    <Font name="System Bold" size="25.0" />
+                                 </font>
+                              </Text>
+                           </children>
+                        </TextFlow>
+                        <VBox id="enter" alignment="CENTER" prefHeight="45.0" prefWidth="626.0" style="-fx-background-radius: 5px;" styleClass="button">
+                           <children>
+                              <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="LÀM NGAY" textAlignment="CENTER" wrappingWidth="258.86192321777344">
+                                 <font>
+                                    <Font name="System Bold" size="20.0" />
+                                 </font>
+                              </Text>
+                           </children>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </VBox>
+                     </children>
+                  </VBox>
+               </children>
+            </FlowPane>
+            <Text id="notfound" fill="WHITE" opacity="0.0" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="section" text="KHÔNG TÌM THẤY" visible="false">
+               <font>
+                  <Font name="System Bold" size="29.0" />
+               </font>
+            </Text>
+            <VBox id="group" opacity="0.0" prefHeight="200.0" prefWidth="100.0" spacing="10.0" styleClass="section" visible="false">
+               <children>
+                  <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="heading" text="TEXT">
+                     <font>
+                        <Font name="System Bold" size="29.0" />
+                     </font>
+                  </Text>
+                  <ScrollPane id="scrollPane" fitToHeight="true" fitToWidth="true" hbarPolicy="NEVER" pannable="true" style="-fx-background-color: none; -fx-background: none;" vbarPolicy="NEVER">
+                     <content>
+                        <FlowPane />
+                     </content>
+                  </ScrollPane>
+               </children>
+            </VBox>
+            <HBox id="create" opacity="0.0" spacing="20.0" styleClass="section" visible="false">
+               <children>
+                  <VBox alignment="TOP_CENTER" prefWidth="342.0" spacing="10.0">
+                     <children>
+                        <ImageView id="img" fitHeight="241.0" fitWidth="320.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../image/background.jpg" />
+                           </image>
+                        </ImageView>
+                        <ScrollPane id="scrollPane" fitToWidth="true" hbarPolicy="NEVER" pannable="true" style="-fx-background-color: none; -fx-background: none; -fx-border-radius: 5; -fx-border-color: white;" vbarPolicy="NEVER" VBox.vgrow="ALWAYS">
+                           <content>
+                              <VBox spacing="5.0">
+                                 <padding>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                 </padding></VBox>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </VBox>
+                  <VBox prefHeight="200.0" prefWidth="100.0" spacing="10.0" HBox.hgrow="ALWAYS">
+                     <children>
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="URL ảnh" wrappingWidth="285.22731018066406">
+                           <font>
+                              <Font name="System Bold" size="24.0" />
+                           </font>
+                        </Text>
+                        <TextField id="url" prefHeight="36.0" prefWidth="320.0" styleClass="textfield" />
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Tiêu đề" wrappingWidth="285.22731018066406">
+                           <font>
+                              <Font name="System Bold" size="24.0" />
+                           </font>
+                        </Text>
+                        <TextField id="title" prefHeight="36.0" prefWidth="320.0" styleClass="textfield" />
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Thẻ" wrappingWidth="294.02735900878906">
+                           <font>
+                              <Font name="System Bold" size="24.0" />
+                           </font>
+                        </Text>
+                        <TextField id="tag" prefHeight="36.0" prefWidth="320.0" styleClass="textfield" />
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Mô tả" wrappingWidth="296.42738342285156">
+                           <font>
+                              <Font name="System Bold" size="24.0" />
+                           </font>
+                        </Text>
+                        <TextArea id="description" prefHeight="200.0" prefWidth="200.0" wrapText="true" VBox.vgrow="ALWAYS" />
+                        <HBox alignment="BOTTOM_RIGHT" prefHeight="45.0" prefWidth="290.0" spacing="5.0">
+                           <children>
+                              <Button id="add" mnemonicParsing="false" prefWidth="165.0" text="Thêm câu" textAlignment="CENTER" textFill="WHITE">
+                                 <font>
+                                    <Font name="System Bold" size="20.0" />
+                                 </font>
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </Button>
+                              <Button id="complete" mnemonicParsing="false" prefWidth="165.0" text="Hoàn tất" textAlignment="CENTER" textFill="WHITE">
+                                 <font>
+                                    <Font name="System Bold" size="20.0" />
+                                 </font>
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </Button>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+               </children>
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+            </HBox>
+            <VBox id="dotest" opacity="0.0" prefHeight="200.0" prefWidth="100.0" spacing="20.0" styleClass="section" visible="false">
+               <children>
+                  <TextFlow>
+                     <children>
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="ID:">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Text>
+                        <Text id="id" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="  #0001  ">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Text>
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="|  ">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Text>
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Câu ">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Text>
+                        <Text id="done" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="1">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Text>
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text=" / ">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Text>
+                        <Text id="total" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="0">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Text>
+                     </children>
+                  </TextFlow>
+                  <TextFlow style="-fx-background-color: linear-gradient(to bottom right, #9fccff, #375bff); -fx-background-radius: 5;" textAlignment="CENTER">
+                     <children>
+                        <Label id="title" alignment="CENTER" prefWidth="630.0" text="ĐỀ BÀI" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+                           <font>
+                              <Font name="System Bold" size="20.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                     <padding>
+                        <Insets bottom="70.0" left="70.0" right="70.0" top="70.0" />
+                     </padding>
+                  </TextFlow>
+                  <GridPane id="opts" hgap="10.0" vgap="10.0" VBox.vgrow="ALWAYS">
+                    <columnConstraints>
+                      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                    </columnConstraints>
+                    <rowConstraints>
+                      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    </rowConstraints>
+                     <children>
+                        <VBox alignment="CENTER" prefHeight="45.0" prefWidth="626.0" style="-fx-background-radius: 5px;" styleClass="button">
+                           <children>
+                              <Text id="text" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="LÀM NGAY" textAlignment="CENTER" wrappingWidth="300.0">
+                                 <font>
+                                    <Font name="System Bold" size="20.0" />
+                                 </font>
+                              </Text>
+                           </children>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </VBox>
+                        <VBox alignment="CENTER" prefHeight="45.0" prefWidth="626.0" style="-fx-background-radius: 5px;" styleClass="button" GridPane.rowIndex="1">
+                           <children>
+                              <Text id="text" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="LÀM NGAY" textAlignment="CENTER" wrappingWidth="300.0">
+                                 <font>
+                                    <Font name="System Bold" size="20.0" />
+                                 </font>
+                              </Text>
+                           </children>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </VBox>
+                        <VBox alignment="CENTER" prefHeight="45.0" prefWidth="626.0" style="-fx-background-radius: 5px;" styleClass="button" GridPane.columnIndex="1">
+                           <children>
+                              <Text id="text" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="LÀM NGAY" textAlignment="CENTER" wrappingWidth="300.0">
+                                 <font>
+                                    <Font name="System Bold" size="20.0" />
+                                 </font>
+                              </Text>
+                           </children>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </VBox>
+                        <VBox alignment="CENTER" prefHeight="45.0" prefWidth="626.0" style="-fx-background-radius: 5px;" styleClass="button" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                           <children>
+                              <Text id="text" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="LÀM NGAY" textAlignment="CENTER" wrappingWidth="300.0">
+                                 <font>
+                                    <Font name="System Bold" size="20.0" />
+                                 </font>
+                              </Text>
+                           </children>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </VBox>
+                     </children>
+                  </GridPane>
+                  <HBox id="buttons" alignment="CENTER" spacing="20.0" visible="false">
+                     <children>
+                        <VBox id="prev" alignment="CENTER" prefHeight="42.0" prefWidth="287.0" style="-fx-background-radius: 5px;" styleClass="button" HBox.hgrow="ALWAYS">
+                           <children>
+                              <ImageView fitHeight="31.0" fitWidth="33.0" pickOnBounds="true" preserveRatio="true" rotate="180.0">
+                                 <image>
+                                    <Image url="@../image/next.png" />
+                                 </image>
+                                 <effect>
+                                    <ColorAdjust brightness="1.0" />
+                                 </effect>
+                              </ImageView>
+                           </children>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </VBox>
+                        <VBox id="next" alignment="CENTER" prefHeight="42.0" prefWidth="287.0" style="-fx-background-radius: 5px;" styleClass="button" HBox.hgrow="ALWAYS">
+                           <children>
+                              <ImageView fitHeight="31.0" fitWidth="33.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../image/next.png" />
+                                 </image>
+                                 <effect>
+                                    <ColorAdjust brightness="1.0" />
+                                 </effect>
+                              </ImageView>
+                           </children>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </VBox>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox id="donetest" alignment="CENTER" opacity="0.0" prefHeight="200.0" prefWidth="100.0" spacing="10.0" styleClass="section" visible="false">
+               <children>
+                  <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="BẠN ĐÃ HOÀN THÀNH">
+                     <font>
+                        <Font name="System Bold" size="29.0" />
+                     </font>
+                  </Text>
+                  <Text id="title" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="TEST">
+                     <font>
+                        <Font name="System Bold" size="35.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets bottom="20.0" />
+                     </VBox.margin>
+                  </Text>
+                  <TextFlow prefWidth="658.0" textAlignment="CENTER">
+                     <children>
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Kết quả đúng: ">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Text>
+                        <Text id="correct" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="0">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Text>
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text=" / ">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Text>
+                        <Text id="total" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="0">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Text>
+                     </children>
+                  </TextFlow>
+                  <HBox alignment="CENTER" spacing="10.0">
+                     <children>
+                        <VBox id="checktest" alignment="CENTER" style="-fx-background-radius: 5px;" styleClass="button">
+                           <children>
+                              <Text id="text" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="XEM LẠI" textAlignment="CENTER" wrappingWidth="157.59996032714844">
+                                 <font>
+                                    <Font name="System Bold" size="20.0" />
+                                 </font>
+                              </Text>
+                           </children>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </VBox>
+                        <VBox id="dotest" alignment="CENTER" style="-fx-background-radius: 5px;" styleClass="button">
+                           <children>
+                              <Text id="text" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="LÀM LẠI" textAlignment="CENTER" wrappingWidth="157.59996032714844">
+                                 <font>
+                                    <Font name="System Bold" size="20.0" />
+                                 </font>
+                              </Text>
+                           </children>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </VBox>
+                        <VBox id="back" alignment="CENTER" style="-fx-background-radius: 5px;" styleClass="button">
+                           <children>
+                              <Text id="text" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="QUAY LẠI" textAlignment="CENTER" wrappingWidth="157.59996032714844">
+                                 <font>
+                                    <Font name="System Bold" size="20.0" />
+                                 </font>
+                              </Text>
+                           </children>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </VBox>
+                     </children>
+                     <VBox.margin>
+                        <Insets top="20.0" />
+                     </VBox.margin>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox id="history" opacity="0.0" prefHeight="200.0" prefWidth="100.0" spacing="10.0" styleClass="section" visible="false">
+               <children>
+                  <TextFlow>
+                     <children>
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Bài đã làm ( ">
+                           <font>
+                              <Font name="System Bold" size="28.0" />
+                           </font>
+                        </Text>
+                        <Text id="doneText" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="0">
+                           <font>
+                              <Font name="System Bold" size="28.0" />
+                           </font>
+                        </Text>
+                        <Text id="text" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text=" )">
+                           <font>
+                              <Font name="System Bold" size="28.0" />
+                           </font>
+                        </Text>
+                     </children>
+                  </TextFlow>
+                  <ScrollPane id="done" fitToWidth="true" hbarPolicy="NEVER" pannable="true" prefHeight="251.0" prefWidth="658.0" style="-fx-background-color: none; -fx-background: none;" vbarPolicy="NEVER" VBox.vgrow="ALWAYS">
+                     <content>
+                        <VBox spacing="5.0" />
+                     </content>
+                  </ScrollPane>
+                  <TextFlow>
+                     <children>
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Bài đã tạo ( ">
+                           <font>
+                              <Font name="System Bold" size="28.0" />
+                           </font>
+                        </Text>
+                        <Text id="createdText" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="0">
+                           <font>
+                              <Font name="System Bold" size="28.0" />
+                           </font>
+                        </Text>
+                        <Text id="text" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text=" )">
+                           <font>
+                              <Font name="System Bold" size="28.0" />
+                           </font>
+                        </Text>
+                     </children>
+                  </TextFlow>
+                  <ScrollPane id="created" fitToWidth="true" hbarPolicy="NEVER" pannable="true" prefHeight="251.0" prefWidth="658.0" style="-fx-background-color: none; -fx-background: none;" vbarPolicy="NEVER" VBox.vgrow="ALWAYS">
+                     <content>
+                        <VBox spacing="5.0" />
+                     </content>
+                  </ScrollPane>
+               </children>
+            </VBox>
+            <VBox id="home" opacity="0.0" prefHeight="200.0" prefWidth="100.0" spacing="10.0" styleClass="section" visible="false">
+               <children>
+                  <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Trang chủ">
+                     <font>
+                        <Font name="System Bold" size="30.0" />
+                     </font>
+                  </Text>
+                  <HBox alignment="CENTER" fillHeight="false" style="-fx-background-color: linear-gradient(to bottom right, #9fccff, #375bff); -fx-background-radius: 10;">
+                     <children>
+                        <VBox alignment="CENTER" spacing="5.0" HBox.hgrow="ALWAYS">
+                           <children>
+                              <TextFlow>
+                                 <children>
+                                    <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="CHÀO MỪNG, ">
+                                       <font>
+                                          <Font name="System Bold" size="40.0" />
+                                       </font>
+                                    </Text>
+                                    <Text id="username" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="USERNAME">
+                                       <font>
+                                          <Font name="System Bold" size="40.0" />
+                                       </font>
+                                    </Text>
+                                 </children>
+                              </TextFlow>
+                              <TextFlow>
+                                 <children>
+                                    <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Tham gia: ">
+                                       <font>
+                                          <Font name="System Bold" size="30.0" />
+                                       </font>
+                                    </Text>
+                                    <Text id="date" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="2000/01/01">
+                                       <font>
+                                          <Font name="System Bold" size="30.0" />
+                                       </font>
+                                    </Text>
+                                 </children>
+                              </TextFlow>
+                           </children>
+                        </VBox>
+                        <VBox alignment="CENTER" spacing="10.0">
+                           <children>
+                              <Pane id="avatar" maxHeight="185.0" maxWidth="185.0" minHeight="-Infinity" minWidth="-Infinity" prefHeight="145.0" prefWidth="145.0">
+                                 <effect>
+                                    <DropShadow>
+                                       <color>
+                                          <Color red="0.529411792755127" green="0.7019608020782471" blue="1.0" />
+                                       </color>
+                                    </DropShadow>
+                                 </effect>
+                              </Pane>
+                              <TextField id="url" focusTraversable="false" promptText="AVATAR URL" />
+                           </children>
+                        </VBox>
+                     </children>
+                     <effect>
+                        <DropShadow>
+                           <color>
+                              <Color red="0.529411792755127" green="0.7019608020782471" blue="1.0" />
+                           </color>
+                        </DropShadow>
+                     </effect>
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                     <padding>
+                        <Insets bottom="20.0" left="150.0" right="230.0" top="20.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER" spacing="10.0">
+                     <effect>
+                        <DropShadow>
+                           <color>
+                              <Color red="0.529411792755127" green="0.7019608020782471" blue="1.0" />
+                           </color>
+                        </DropShadow>
+                     </effect>
+                     <children>
+                        <VBox alignment="CENTER" style="-fx-background-color: linear-gradient(to bottom right, #9fccff, #375bff); -fx-background-radius: 10;" HBox.hgrow="ALWAYS">
+                           <children>
+                              <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="HOÀN THÀNH">
+                                 <font>
+                                    <Font name="System Bold" size="27.0" />
+                                 </font>
+                              </Text>
+                              <Text id="done" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="0">
+                                 <font>
+                                    <Font name="System Bold" size="38.0" />
+                                 </font>
+                              </Text>
+                           </children>
+                           <HBox.margin>
+                              <Insets />
+                           </HBox.margin>
+                           <padding>
+                              <Insets bottom="10.0" top="10.0" />
+                           </padding>
+                        </VBox>
+                        <VBox alignment="CENTER" style="-fx-background-color: linear-gradient(to bottom right, #9fccff, #375bff); -fx-background-radius: 10;" HBox.hgrow="ALWAYS">
+                           <children>
+                              <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="SỐ BÀI ĐÃ TẠO">
+                                 <font>
+                                    <Font name="System Bold" size="27.0" />
+                                 </font>
+                              </Text>
+                              <Text id="created" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="0">
+                                 <font>
+                                    <Font name="System Bold" size="38.0" />
+                                 </font>
+                              </Text>
+                           </children>
+                           <HBox.margin>
+                              <Insets />
+                           </HBox.margin>
+                           <padding>
+                              <Insets bottom="10.0" top="10.0" />
+                           </padding>
+                        </VBox>
+                     </children>
+                  </HBox>
+                  <Text id="text" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Thông báo">
+                     <font>
+                        <Font name="System Bold" size="28.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets bottom="10.0" top="15.0" />
+                     </VBox.margin>
+                  </Text>
+                  <ScrollPane id="scrollPane" fitToWidth="true" hbarPolicy="NEVER" pannable="true" style="-fx-background-color: transparent; -fx-background: transparent;" vbarPolicy="NEVER">
+                     <content>
+                        <VBox spacing="5.0" />
+                     </content>
+                  </ScrollPane>
+               </children>
+            </VBox>
+            <VBox id="database" opacity="0.0" prefHeight="200.0" prefWidth="100.0" spacing="10.0" styleClass="section" visible="false">
+               <children>
+                  <TextFlow>
+                     <children>
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Tài khoản ( ">
+                           <font>
+                              <Font name="System Bold" size="28.0" />
+                           </font>
+                        </Text>
+                        <Text id="accounts" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="0">
+                           <font>
+                              <Font name="System Bold" size="28.0" />
+                           </font>
+                        </Text>
+                        <Text id="text" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text=" )">
+                           <font>
+                              <Font name="System Bold" size="28.0" />
+                           </font>
+                        </Text>
+                     </children>
+                  </TextFlow>
+                  <ScrollPane id="account" fitToWidth="true" hbarPolicy="NEVER" pannable="true" prefHeight="251.0" prefWidth="658.0" style="-fx-background-color: none; -fx-background: none;" vbarPolicy="NEVER" VBox.vgrow="ALWAYS">
+                     <content>
+                        <VBox spacing="5.0" />
+                     </content>
+                  </ScrollPane>
+                  <TextFlow>
+                     <children>
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Bài trắc nghiệm ( ">
+                           <font>
+                              <Font name="System Bold" size="28.0" />
+                           </font>
+                        </Text>
+                        <Text id="tests" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="0">
+                           <font>
+                              <Font name="System Bold" size="28.0" />
+                           </font>
+                        </Text>
+                        <Text id="text" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text=" )">
+                           <font>
+                              <Font name="System Bold" size="28.0" />
+                           </font>
+                        </Text>
+                     </children>
+                  </TextFlow>
+                  <ScrollPane id="test" fitToWidth="true" hbarPolicy="NEVER" pannable="true" prefHeight="251.0" prefWidth="658.0" style="-fx-background-color: none; -fx-background: none;" vbarPolicy="NEVER" VBox.vgrow="ALWAYS">
+                     <content>
+                        <VBox spacing="5.0" />
+                     </content>
+                  </ScrollPane>
+                  <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Thông báo" wrappingWidth="294.02735900878906">
+                     <font>
+                        <Font name="System Bold" size="24.0" />
+                     </font>
+                  </Text>
+                  <TextField id="titleInput" focusTraversable="false" prefHeight="36.0" prefWidth="658.0" promptText="Tiêu đề">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </TextField>
+                  <TextArea id="detailInput" focusTraversable="false" prefHeight="200.0" prefWidth="658.0" promptText="Nội dung" wrapText="true" VBox.vgrow="ALWAYS" />
+                  <HBox alignment="BOTTOM_RIGHT" prefHeight="45.0" prefWidth="290.0" spacing="5.0">
+                     <children>
+                        <Button id="send" mnemonicParsing="false" prefWidth="165.0" text="Xác nhận" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="20.0" />
+                           </font>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                        <Button id="cancel" mnemonicParsing="false" prefWidth="165.0" text="Hủy" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="20.0" />
+                           </font>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+         <padding>
+            <Insets bottom="40.0" left="40.0" right="40.0" top="40.0" />
+         </padding>
+      </StackPane>
+   </center>
+</BorderPane>

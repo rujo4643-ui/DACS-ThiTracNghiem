@@ -1,0 +1,104 @@
+.root {
+    -fx-background-image: url("image/background.jpg");
+    -fx-background-repeat: no-repeat;
+    -fx-background-size: cover;
+    -fx-background-position: center;
+}
+
+#hyperlink:hover {
+    -fx-underline: true;
+    -fx-font-size: 14px;
+}
+
+#submit {
+    -fx-background-color: #3724bb;
+}
+
+#submit:hover {
+    -fx-background-color: #412bce;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+#submit:pressed {
+    -fx-background-color: #261978;
+}
+
+.button {
+    -fx-background-color: linear-gradient(to bottom, #9fccff, #37aaff);
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom, #97c0ef, #3299e9);
+    -fx-scale-x: 1.01;
+    -fx-scale-y: 1.01;
+}
+
+.button:pressed {
+    -fx-background-color: linear-gradient(to bottom, #8bb1dc, #3192dc);
+}
+
+.correct {
+    -fx-background-color: linear-gradient(to bottom, #9fffae, #41ff37);
+}
+
+.correct:hover {
+    -fx-background-color: linear-gradient(to bottom, #97ef9e, #32e94e);
+    -fx-scale-x: 1.01;
+    -fx-scale-y: 1.01;
+}
+
+.correct:pressed {
+    -fx-background-color: linear-gradient(to bottom, #8bdc97, #31dc3a);
+}
+
+.incorrect {
+    -fx-background-color: linear-gradient(to bottom, #ff9f9f, #ff3737);
+}
+
+.incorrect:hover {
+    -fx-background-color: linear-gradient(to bottom, #ef9797, #e93232);
+    -fx-scale-x: 1.01;
+    -fx-scale-y: 1.01;
+}
+
+.incorrect:pressed {
+    -fx-background-color: linear-gradient(to bottom, #dc8b8b, #dc3131);
+}
+
+#select #shadow {
+    visibility: visible;
+}
+
+#select #icon {
+    visibility: visible;
+}
+
+.nav #shadow {
+    visibility: hidden;
+}
+
+.nav #icon {
+    visibility: hidden;
+}
+
+.nav:hover #shadow {
+    visibility: visible;
+}
+
+.nav:hover #icon {
+    visibility: visible;
+}
+
+
+#avatar {
+    -fx-background-color: white;
+    -fx-background-position: center;
+    -fx-background-size: cover;
+    -fx-shape:  "M 100, 100 m -75, 0 a 75,75 0 1,0 150,0 a 75,75 0 1,0 -150,0";
+}
+
+.test:hover {
+    -fx-border-width: 3;
+    -fx-border-color: white;
+}

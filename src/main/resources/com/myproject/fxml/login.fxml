@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.ColorAdjust?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.text.TextFlow?>
+
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="665.0" prefWidth="923.0" spacing="20.0" style="-fx-background-color: #080f60;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <StackPane id="error" maxHeight="150.0" opacity="0.0" prefHeight="50.0" prefWidth="923.0">
+         <children>
+            <Rectangle arcHeight="35.0" arcWidth="35.0" fill="#ff8a8a" height="50.0" strokeType="INSIDE" width="565.0">
+               <effect>
+                  <DropShadow>
+                     <color>
+                        <Color red="1.0" green="0.5407407283782959" blue="0.5407407283782959" />
+                     </color>
+                  </DropShadow>
+               </effect>
+            </Rectangle>
+            <Text id="text" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="N/A" textAlignment="CENTER" wrappingWidth="543.7366390228271">
+               <font>
+                  <Font name="System Bold" size="17.0" />
+               </font>
+            </Text>
+            <ImageView fitHeight="27.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../image/error.png" />
+               </image>
+               <effect>
+                  <ColorAdjust brightness="1.0" />
+               </effect>
+               <StackPane.margin>
+                  <Insets right="500.0" />
+               </StackPane.margin>
+            </ImageView>
+            <ImageView fitHeight="27.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../image/error.png" />
+               </image>
+               <effect>
+                  <ColorAdjust brightness="1.0" />
+               </effect>
+               <StackPane.margin>
+                  <Insets left="500.0" />
+               </StackPane.margin>
+            </ImageView>
+         </children>
+         <VBox.margin>
+            <Insets />
+         </VBox.margin>
+      </StackPane>
+      <StackPane id="form" opacity="0.0" prefHeight="150.0" prefWidth="200.0">
+         <children>
+            <Rectangle arcHeight="35.0" arcWidth="35.0" height="395.0" strokeType="INSIDE" width="685.0">
+               <effect>
+                  <DropShadow>
+                     <color>
+                        <Color red="0.529629647731781" green="0.7020987868309021" blue="1.0" />
+                     </color>
+                  </DropShadow>
+               </effect>
+               <fill>
+                  <LinearGradient endX="1.0" endY="1.0" startX="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.6222222447395325" green="0.7985185384750366" blue="1.0" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.21481481194496155" green="0.3587654232978821" blue="1.0" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </fill>
+               <StackPane.margin>
+                  <Insets />
+               </StackPane.margin>
+            </Rectangle>
+            <Rectangle arcHeight="35.0" arcWidth="35.0" fill="WHITE" height="395.0" strokeType="INSIDE" width="355.0">
+               <StackPane.margin>
+                  <Insets left="330.0" />
+               </StackPane.margin>
+               <effect>
+                  <DropShadow height="0.0" radius="4.75">
+                     <color>
+                        <Color red="0.557894766330719" green="0.557894766330719" blue="0.557894766330719" />
+                     </color>
+                  </DropShadow>
+               </effect>
+            </Rectangle>
+            <Text fill="WHITE" stroke="WHITE" text="ĐĂNG NHẬP TÀI KHOẢN" textAlignment="CENTER" wrappingWidth="469.3366714414508">
+               <font>
+                  <Font name="System Bold" size="21.0" />
+               </font>
+               <StackPane.margin>
+                  <Insets right="360.0" top="130.0" />
+               </StackPane.margin>
+            </Text>
+            <VBox alignment="CENTER" prefHeight="418.0" prefWidth="579.0" spacing="20.0">
+               <children>
+                  <StackPane prefHeight="50.0" prefWidth="200.0">
+                     <children>
+                        <TextField id="username" focusTraversable="false" maxWidth="-Infinity" prefHeight="46.0" prefWidth="284.0" promptText="TÊN NGƯỜI DÙNG" style="-fx-border-radius: 10; -fx-background-color: white; -fx-border-color: gray;">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                        </TextField>
+                        <ImageView fitHeight="33.0" fitWidth="31.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../image/user.png" />
+                           </image>
+                           <StackPane.margin>
+                              <Insets right="240.0" />
+                           </StackPane.margin>
+                        </ImageView>
+                     </children>
+                  </StackPane>
+                  <StackPane prefHeight="50.0" prefWidth="200.0">
+                     <children>
+                        <PasswordField id="password" focusTraversable="false" maxWidth="-Infinity" prefHeight="46.0" prefWidth="284.0" promptText="MẬT KHẨU" style="-fx-border-radius: 10; -fx-background-color: white; -fx-border-color: gray;">
+                           <StackPane.margin>
+                              <Insets />
+                           </StackPane.margin>
+                           <padding>
+                              <Insets left="40.0" />
+                           </padding>
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </PasswordField>
+                        <ImageView fitHeight="23.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../image/lock.png" />
+                           </image>
+                           <StackPane.margin>
+                              <Insets right="240.0" />
+                           </StackPane.margin>
+                        </ImageView>
+                     </children>
+                  </StackPane>
+                  <Button id="submit" alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" prefHeight="44.0" prefWidth="284.0" style="-fx-background-radius: 150px;" text="XÁC NHẬN" textFill="WHITE">
+                     <font>
+                        <Font name="Arial Bold" size="16.0" />
+                     </font>
+                     <effect>
+                        <DropShadow blurType="ONE_PASS_BOX" height="10.0" offsetX="3.0" offsetY="3.0" radius="3.25" width="5.0">
+                           <color>
+                              <Color opacity="0.2036474645137787" />
+                           </color>
+                        </DropShadow>
+                     </effect>
+                     <VBox.margin>
+                        <Insets top="10.0" />
+                     </VBox.margin>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </Button>
+                  <TextFlow prefHeight="20.0" prefWidth="200.0" textAlignment="CENTER">
+                     <children>
+                        <Text strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-family: &quot;Arial&quot;; -fx-font-weight: bold;" text="Chưa có tài khoản? " textAlignment="CENTER">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Text>
+                        <Text id="hyperlink" fill="#002594" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-family: &quot;Arial&quot;; -fx-font-weight: bold;" text="Chuyển sang Đăng kí" textAlignment="CENTER">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Text>
+                     </children>
+                     <VBox.margin>
+                        <Insets top="5.0" />
+                     </VBox.margin>
+                  </TextFlow>
+               </children>
+               <StackPane.margin>
+                  <Insets left="330.0" />
+               </StackPane.margin>
+            </VBox>
+            <ImageView fitHeight="153.0" fitWidth="149.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../image/logo.png" />
+               </image>
+               <effect>
+                  <ColorAdjust brightness="1.0" />
+               </effect>
+               <StackPane.margin>
+                  <Insets bottom="70.0" right="360.0" />
+               </StackPane.margin>
+            </ImageView>
+         </children>
+      </StackPane>
+   </children>
+   <opaqueInsets>
+      <Insets />
+   </opaqueInsets>
+</VBox>

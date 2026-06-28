@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.text.TextFlow?>
+
+<BorderPane prefHeight="45.0" prefWidth="656.0" style="-fx-background-color: linear-gradient(to bottom, #9fccff, #37aaff); -fx-background-radius: 5;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <padding>
+      <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+   </padding>
+   <center>
+      <TextFlow prefHeight="28.0" prefWidth="436.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label id="title" prefHeight="28.0" prefWidth="347.0" text="Text" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="19.0" />
+               </font>
+            </Label>
+            <Text id="title" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="  |  ">
+               <font>
+                  <Font name="System Bold" size="19.0" />
+               </font>
+            </Text>
+            <Text id="correct" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="0" wrappingWidth="339.57472229003906">
+               <font>
+                  <Font name="System Bold" size="19.0" />
+               </font>
+            </Text>
+            <Text id="title" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text=" / " wrappingWidth="339.57472229003906">
+               <font>
+                  <Font name="System Bold" size="19.0" />
+               </font>
+            </Text>
+            <Text id="total" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="0" wrappingWidth="339.57472229003906">
+               <font>
+                  <Font name="System Bold" size="19.0" />
+               </font>
+            </Text>
+         </children>
+      </TextFlow>
+   </center>
+   <right>
+      <Text id="date" fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="00:00:00 2000/01/01" textAlignment="RIGHT" wrappingWidth="201.97474110126495" BorderPane.alignment="CENTER">
+         <font>
+            <Font name="System Bold" size="19.0" />
+         </font>
+      </Text>
+   </right>
+</BorderPane>
